@@ -65,21 +65,12 @@
     <div class="menu">
         <div class="item">
             <a href="index.html">Inicio</a>
-        </div>
-
-        <div class="item">
-            <a href="#">AnkerGames</a>
             <div class="desplegable">
-                <a href="https://www.google.com/goto?url=CAESVAHEIkXXBAZ7YcJogOgPxSUvf1MhjsYsYY0lrwEyph96hUav6ZSPPCM0Tjtg7Qszb_KgVXcgKn4Qk_hOUWMGqHxGqTrDwChwaL-RU_1mJU5f-a9LbQ&gsessionid=GiJ79st9q129xliJ6X-BnTkoPuhyheJ71BBDNVD25fylj28ElsYJDg">AnkerGames</a>
+                <a href="https://github.com/holaholahola8484484/proyecto-clase.git">Descargar</a>
             </div>
         </div>
 
-        <div class="item">
-            <a href="#">El amigos</a>
-            <div class="desplegable">
-                <a href="https://www.google.com/goto?url=CAESWwHEIkXX8nv8WYdOgAqYFhQiGh4pe1kC2SVfmXSZKsrvxvHh6ryTZIaYuhgldd3Hqb4tZ_gGstVWhNHdHAUN69CAE6A9PW8DHgr-0y1EDLLqZuf3beAi03QdrVE&gsessionid=3idVueHXUatWHhklm7xYif2D95JzC5WZtZJW29A45rhXaEHwgZs7Yg">El amigos</a>
-            </div>
-        </div>
+        <button onclick="activarMusica()">🎵 Activar música</button>
     </div>
 
     <div style="text-align: center; font-family: Arial; color: orange; font-size: 100px;">
@@ -94,16 +85,14 @@
     <p><a href="https://www.google.com/goto?url=CAESWwHEIkXX8nv8WYdOgAqYFhQiGh4pe1kC2SVfmXSZKsrvxvHh6ryTZIaYuhgldd3Hqb4tZ_gGstVWhNHdHAUN69CAE6A9PW8DHgr-0y1EDLLqZuf3beAi03QdrVE&gsessionid=3idVueHXUatWHhklm7xYif2D95JzC5WZtZJW29A45rhXaEHwgZs7Yg" style="color: orange;">El amigos</a></p>
 
     <button onclick="let f = document.getElementById('foto'); f.style.display = f.style.display === 'none' ? 'block' : 'none';" style="position: fixed; bottom: 5px; right: 5px; font-size: 9px; padding: 1px 4px;">.</button>
-    <img id="foto" src="anotop at.jpg" style="display: none;">
+    <img id="foto" src="foto2.jpg" style="display: none;">
 
     <button onclick="let f2 = document.getElementById('foto2'); f2.style.display = f2.style.display === 'none' ? 'block' : 'none';" style="position: fixed; bottom: 5px; left: 5px; font-size: 9px; padding: 1px 4px;">.</button>
-    <img id="foto2" src="juanito.jpg" width="300" style="display: none;">
+    <img id="foto2" src="foto1.jpg" width="300" style="display: none;">
 
     <audio id="musica" loop>
         <source src="musica.mp3" type="audio/mpeg">
     </audio>
-
-    <button onclick="activarMusica()">🎵 Activar música</button>
 
     <script>
         const audio = document.getElementById("musica");
